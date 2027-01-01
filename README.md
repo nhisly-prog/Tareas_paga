@@ -31,6 +31,10 @@ Tareas de casa, puntos del mes y ahorros. La página va en GitHub Pages y los da
 - No cambies el nombre de una persona después de empezar: su historial va unido a él.
 - Si cambias `Code.gs`, publica una versión nueva en **Implementar > Gestionar implementaciones**.
 
+## Atletismo
+
+Las marcas se leen de `datos.json`, en el repositorio Resultados_JAS, y se actualizan solas. Cada niño se reconoce por el nombre de pila de la pestaña **Personas**. Si usa un apodo, la página le pedirá su nombre completo una vez en cada dispositivo.
+
 ## Privacidad
 
 No subas al repositorio el enlace familiar, el código ni la dirección `/exec`. Quien tenga el enlace puede ver y apuntar datos. Si se escapa, cambia el código en **Ajustes** y vuelve a compartir el enlace.
