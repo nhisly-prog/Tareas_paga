@@ -1,10 +1,11 @@
 {
+ "version": 2,
  "completo": true,
  "marcas": {
   "h7e0pcqscc": [
    {
     "prueba": "200 m",
-    "pista": "AL",
+    "pista": "PC",
     "marca": "46.73",
     "viento": "",
     "fecha": "2022-12-11",
@@ -24,7 +25,7 @@
    },
    {
     "prueba": "60 m",
-    "pista": "AL",
+    "pista": "PC",
     "marca": "12.60",
     "viento": "",
     "fecha": "2022-12-18",
@@ -34,7 +35,7 @@
    },
    {
     "prueba": "Alçada",
-    "pista": "AL",
+    "pista": "PC",
     "marca": "0.65",
     "viento": "",
     "fecha": "2022-12-18",
@@ -93,16 +94,6 @@
     "pagina": 7
    },
    {
-    "prueba": "Pes 2kg",
-    "pista": "PC",
-    "marca": "2:37.34",
-    "viento": "",
-    "fecha": "2023-12-17",
-    "titulo": "Trofeu Sabadell de Promoció en pista coberta (10è Memorial Natàlia Amiel)",
-    "url": "https://fcatletisme.cat/wp-content/uploads/2023/12/resultat-20231217-trofeusabadellpromociopc.pdf",
-    "pagina": 20
-   },
-   {
     "prueba": "60 m",
     "pista": "PC",
     "marca": "11.23",
@@ -133,7 +124,7 @@
     "pagina": 14
    },
    {
-    "prueba": "Javelina",
+    "prueba": "Vortex",
     "pista": "AL",
     "marca": "16.33",
     "viento": "",
@@ -153,16 +144,6 @@
     "pagina": 1
    },
    {
-    "prueba": "Javelina",
-    "pista": "AL",
-    "marca": "15.64",
-    "viento": "",
-    "fecha": "2024-05-18",
-    "titulo": "Jornada Control Promoció Vallès",
-    "url": "https://fcatletisme.cat/wp-content/uploads/2024/05/resultat-20240518-controlpromociosabadell.pdf",
-    "pagina": 6
-   },
-   {
     "prueba": "Llargada",
     "pista": "AL",
     "marca": "2.56",
@@ -173,8 +154,18 @@
     "pagina": 4
    },
    {
-    "prueba": "1000 m",
+    "prueba": "Vortex",
     "pista": "AL",
+    "marca": "15.64",
+    "viento": "",
+    "fecha": "2024-05-18",
+    "titulo": "Jornada Control Promoció Vallès",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2024/05/resultat-20240518-controlpromociosabadell.pdf",
+    "pagina": 6
+   },
+   {
+    "prueba": "1000 m",
+    "pista": "PC",
     "marca": "3:58.99",
     "viento": "",
     "fecha": "2024-12-28",
@@ -184,7 +175,7 @@
    },
    {
     "prueba": "1000 m",
-    "pista": "AL",
+    "pista": "PC",
     "marca": "3:41.18",
     "viento": "",
     "fecha": "2025-02-22",
@@ -194,7 +185,7 @@
    },
    {
     "prueba": "Llargada",
-    "pista": "AL",
+    "pista": "PC",
     "marca": "2.82",
     "viento": "",
     "fecha": "2025-02-22",
@@ -204,7 +195,7 @@
    },
    {
     "prueba": "Llargada",
-    "pista": "AL",
+    "pista": "PC",
     "marca": "2.67",
     "viento": "",
     "fecha": "2025-03-08",
@@ -436,7 +427,7 @@
   "1d2oo4p7a8v": [
    {
     "prueba": "60 m",
-    "pista": "AL",
+    "pista": "PC",
     "marca": "11.04",
     "viento": "",
     "fecha": "2022-12-11",
@@ -446,7 +437,7 @@
    },
    {
     "prueba": "600 m",
-    "pista": "AL",
+    "pista": "PC",
     "marca": "2:28.48",
     "viento": "",
     "fecha": "2022-12-11",
@@ -515,26 +506,6 @@
     "pagina": 22
    },
    {
-    "prueba": "Javelina",
-    "pista": "AL",
-    "marca": "13.40",
-    "viento": "",
-    "fecha": "2023-04-23",
-    "titulo": "Decath-club (1a Jornada de Combinada per equips de Promoció)",
-    "url": "https://fcatletisme.cat/wp-content/uploads/2023/04/resultat-20230423-decathclubsabadell.pdf",
-    "pagina": 10
-   },
-   {
-    "prueba": "Javelina 500g",
-    "pista": "AL",
-    "marca": "43.77",
-    "viento": "",
-    "fecha": "2023-04-23",
-    "titulo": "Decath-club (1a Jornada de Combinada per equips de Promoció)",
-    "url": "https://fcatletisme.cat/wp-content/uploads/2023/04/resultat-20230423-decathclubsabadell.pdf",
-    "pagina": 5
-   },
-   {
     "prueba": "Llargada",
     "pista": "AL",
     "marca": "2.95",
@@ -543,6 +514,16 @@
     "titulo": "Decath-club (1a Jornada de Combinada per equips de Promoció)",
     "url": "https://fcatletisme.cat/wp-content/uploads/2023/04/resultat-20230423-decathclubsabadell.pdf",
     "pagina": 9
+   },
+   {
+    "prueba": "Vortex",
+    "pista": "AL",
+    "marca": "13.40",
+    "viento": "",
+    "fecha": "2023-04-23",
+    "titulo": "Decath-club (1a Jornada de Combinada per equips de Promoció)",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2023/04/resultat-20230423-decathclubsabadell.pdf",
+    "pagina": 10
    },
    {
     "prueba": "1000 m",
@@ -675,16 +656,6 @@
     "pagina": 35
    },
    {
-    "prueba": "Pes 2kg",
-    "pista": "PC",
-    "marca": "2:20.62",
-    "viento": "",
-    "fecha": "2023-12-17",
-    "titulo": "Trofeu Sabadell de Promoció en pista coberta (10è Memorial Natàlia Amiel)",
-    "url": "https://fcatletisme.cat/wp-content/uploads/2023/12/resultat-20231217-trofeusabadellpromociopc.pdf",
-    "pagina": 17
-   },
-   {
     "prueba": "600 m",
     "pista": "PC",
     "marca": "2:07.10",
@@ -723,16 +694,6 @@
     "titulo": "Control de Promoció Sub 8-10-12 (1a Jornada)",
     "url": "https://fcatletisme.cat/wp-content/uploads/2024/04/resultat-20240420-controlsub81012vilanova.pdf",
     "pagina": 43
-   },
-   {
-    "prueba": "2000 m marxa",
-    "pista": "AL",
-    "marca": "7:48.15",
-    "viento": "",
-    "fecha": "2024-05-04",
-    "titulo": "Campionat de Catalunya de Clubs Sub 12",
-    "url": "https://fcatletisme.cat/wp-content/uploads/2024/05/resultat-20240504-catclubssub12mataro.pdf",
-    "pagina": 27
    },
    {
     "prueba": "600 m",
@@ -785,16 +746,6 @@
     "pagina": 10
    },
    {
-    "prueba": "Javelina",
-    "pista": "AL",
-    "marca": "39.82",
-    "viento": "",
-    "fecha": "2024-05-18",
-    "titulo": "Jornada Control Promoció Vallès",
-    "url": "https://fcatletisme.cat/wp-content/uploads/2024/05/resultat-20240518-controlpromociosabadell.pdf",
-    "pagina": 7
-   },
-   {
     "prueba": "Alçada",
     "pista": "AL",
     "marca": "1.18",
@@ -816,7 +767,7 @@
    },
    {
     "prueba": "1000 m",
-    "pista": "AL",
+    "pista": "PC",
     "marca": "4:13.10",
     "viento": "",
     "fecha": "2024-12-28",
@@ -826,7 +777,7 @@
    },
    {
     "prueba": "Alçada",
-    "pista": "AL",
+    "pista": "PC",
     "marca": "1.00",
     "viento": "",
     "fecha": "2024-12-28",
@@ -836,7 +787,7 @@
    },
    {
     "prueba": "Llargada",
-    "pista": "AL",
+    "pista": "PC",
     "marca": "3.19",
     "viento": "",
     "fecha": "2025-01-18",
@@ -846,7 +797,7 @@
    },
    {
     "prueba": "200 m",
-    "pista": "AL",
+    "pista": "PC",
     "marca": "33.28",
     "viento": "",
     "fecha": "2025-02-22",
@@ -856,7 +807,7 @@
    },
    {
     "prueba": "200 m",
-    "pista": "AL",
+    "pista": "PC",
     "marca": "32.73",
     "viento": "",
     "fecha": "2025-03-08",
@@ -866,7 +817,7 @@
    },
    {
     "prueba": "Alçada",
-    "pista": "AL",
+    "pista": "PC",
     "marca": "1.10",
     "viento": "",
     "fecha": "2025-03-08",
@@ -1380,13 +1331,6 @@
  "revisar": {
   "https://fcatletisme.cat/wp-content/uploads/2023/12/resultat-20231210-trofeusabadellpromociopc.pdf": [
    33
-  ],
-  "https://fcatletisme.cat/wp-content/uploads/2024/04/resultat-20240406-catrelleuspromociopreviaarbeca.pdf": [
-   22,
-   24
-  ],
-  "https://fcatletisme.cat/wp-content/uploads/2024/05/resultat-20240518-controlpromociosabadell.pdf": [
-   6
   ],
   "https://fcatletisme.cat/wp-content/uploads/2026/05/resultat-20260509-controlpromociovallessabadell.pdf": [
    37
