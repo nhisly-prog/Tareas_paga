@@ -28,17 +28,19 @@ def get(url, **kw):
         _sesion = requests.Session()
         _sesion.verify = False
         _sesion.headers["User-Agent"] = "Mozilla/5.0"
-    for intento in range(3):
+    esperas = (15, 60, 180)      # la web de la federación a veces deja de responder un rato
+    for intento in range(len(esperas) + 1):
         try:
-            r = _sesion.get(url, timeout=120, **kw)
+            r = _sesion.get(url, timeout=(20, 120), **kw)
             r.raise_for_status()
             time.sleep(0.4)
             return r
         except Exception as ex:
             codigo = getattr(getattr(ex, "response", None), "status_code", 0)
-            if intento == 2 or codigo in (400, 403, 404):
+            if intento == len(esperas) or codigo in (400, 401, 403, 404, 410):
                 raise
-            time.sleep(5)
+            print(f"Sin respuesta, reintento en {esperas[intento]} s:", type(ex).__name__, flush=True)
+            time.sleep(esperas[intento])
 
 def eventos(desde, hasta):
     p = 1
@@ -303,6 +305,7 @@ def main(todo):
         SALIDA.write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
     guardar()
+    seguidos = 0
     for n, (url, (fecha, titulo)) in enumerate(sorted(actas.items(), key=lambda x: x[1][0]), 1):
         try:
             marcas, dudas = leer_pdf(get(url).content, fecha, titulo, url)
@@ -310,7 +313,12 @@ def main(todo):
             print("ERROR (se reintentará la próxima vez):", url, ex)
             if "404" in str(ex):
                 del d["pendientes"][url]
+            seguidos += type(ex).__name__ in ("ConnectTimeout", "ConnectionError", "ReadTimeout")
+            if seguidos >= 3:      # la web ha dejado de responder: se guarda lo leído y se sigue otro día
+                guardar()
+                sys.exit(f"La web no responde. Quedan {len(d['pendientes'])} actas para la próxima vez.")
             continue
+        seguidos = 0
         del d["pendientes"][url]
         for k in list(d["marcas"]):       # si el acta se ha corregido, manda la versión nueva
             d["marcas"][k] = [m for m in d["marcas"][k] if m["url"] != url]
