@@ -8,6 +8,7 @@ from urllib.parse import urljoin
 
 WEB = "https://fcatletisme.cat"
 DESDE = "2021-10-01"      # inicio de la temporada 2022
+VERSION = 2               # al cambiarla se vuelven a leer las actas donde salen
 MARGEN = 21               # días que se vuelven a revisar (actas tardías o corregidas)
 SALIDA = pathlib.Path("marcas.json")
 ES_RESULTADO = re.compile(r"/wp-content/uploads/(?:[^/]+/)*[^/]*resulta(?:t|do)s?[^/]*\.pdf$", re.I)
@@ -112,6 +113,8 @@ def prueba_de(txt):
                            ("heptatl", "Heptatló"), ("octatl", "Octatló"), ("decatl", "Decatló"), ("triatl", "Triatló")):
         if patron in t:
             return nombre
+    if "vortex" in t:                     # el acta pone "Jabalina Vortex"
+        return "Vortex"
     for patron, nombre in ((r"longitud|llargada", "Llargada"), (r"altura|alcada", "Alçada"),
                            (r"pertiga|perxa", "Perxa"), (r"triple", "Triple"),
                            (r"\bpeso\b|\bpes\b", "Pes"), (r"jabalina|javelina", "Javelina"), (r"javalot", "Javalot"),
@@ -119,8 +122,6 @@ def prueba_de(txt):
         if re.search(patron, t):
             p = re.search(r"(\d+(?:[.,]\d+)?)\s*(kg|g)\b", t)
             return f"{nombre} {p[1]}{p[2]}" if p else nombre
-    if "vortex" in t:
-        return "Vortex"
     if re.search(r"pelota|pilota", t):
         return "Pilota"
     if re.search(r"milla|\bmile", t):
@@ -214,7 +215,9 @@ def leer_antigua(words, memoria):
     titulos = []
     for y, _, t in filas_txt:
         s = sin_acentos(t)
-        if (len(t) < 70 and not re.search(r"\d/\d|20\d\d|control|campionat|campeonato|trofeu|copa|jornada", s)
+        if re.search(r"\b\d ?x ?\d+|relev(?!istas)", s) and len(t) < 70:
+            titulos.append((y, "relevo", s))
+        elif (len(t) < 70 and not re.search(r"\d/\d|20\d\d|control|campionat|campeonato|trofeu|copa|jornada", s)
                 and re.search(r"\bmas|\bfem|\bsub ?-?\d|\bpc\b|\bal\b|\b(?:al|pc)?sub\d|\bm\.? ?ll", s) and prueba_de(t)):
             titulos.append((y, prueba_de(t), s))
     columnas = [w for w in words if w[4] == "Marca"] or [w for w in words if w[4] in ("Puntos", "Ptos")]
@@ -226,6 +229,9 @@ def leer_antigua(words, memoria):
         antes = [x for x in titulos if x[0] < y]
         _, prueba, titulo = antes[-1] if antes else (0, *memoria.get("titulo", (None, "")))
         cols = [c for c in columnas if c[1] < y]
+        equipos = [w[1] for w in words if w[4].startswith("Relevista") and w[1] < y]
+        if prueba == "relevo" or (equipos and cols and abs(max(equipos) - max(c[1] for c in cols)) < 20):
+            continue            # marca de equipo, no individual
         if not prueba or not cols:
             filas.append((clave, prueba, "", None, "", "", False))
             continue
@@ -245,8 +251,7 @@ def leer_antigua(words, memoria):
             marca = marca.replace(".", "")
         elif COMBINADA.search(prueba):
             marca = None        # clasificación parcial de una combinada: no es una marca
-        pista = "PC" if re.search(r"\bpc|cubierta|coberta", titulo) or (
-            not re.search(r"\bal", titulo) and re.search(r"coberta|cubierta", texto)) else "AL"
+        pista = "PC" if re.search(r"\bpc|cubierta|coberta", titulo + " " + texto) else "AL"
         viento = ""
         if pista == "AL" and prueba.split()[0] in CORTAS and ronda:
             v = re.search(r"Viento:\s*([+-]\d+\.\d)", ronda[-1])
@@ -262,6 +267,7 @@ def leer_pdf(contenido, fecha, titulo, url):
     """Devuelve (marcas, páginas donde salen pero no se ha entendido la marca)."""
     import pymupdf
     marcas, dudas, memoria = [], set(), {}
+    cubierta = re.search(r"coberta|cubierta|short track", sin_acentos(titulo))
     with pymupdf.open(stream=contenido, filetype="pdf") as doc:
         antiguo = any("RFEAManager" in doc[i].get_text() for i in range(min(4, len(doc))))
         for page in doc:
@@ -278,7 +284,7 @@ def leer_pdf(contenido, fecha, titulo, url):
                             dudas.add(page.number + 1)
             for clave, prueba, pista, marca, viento, dia, nula in filas:
                 if marca:
-                    marcas.append((clave, {"prueba": prueba, "pista": pista, "marca": marca, "viento": viento,
+                    marcas.append((clave, {"prueba": prueba, "pista": "PC" if cubierta else pista, "marca": marca, "viento": viento,
                                            "fecha": dia or fecha, "titulo": titulo, "url": url, "pagina": page.number + 1}))
                 elif not nula:
                     dudas.add(page.number + 1)
@@ -288,11 +294,16 @@ def main(todo):
     hoy = dt.date.today()
     d = json.loads(SALIDA.read_text(encoding="utf-8")) if SALIDA.exists() else {}
     todo = todo or not d.get("completo")
-    d = {"completo": d.get("completo", False), "marcas": d.get("marcas", {}), "pendientes": d.get("pendientes", {}),
+    viejo = d.get("version") != VERSION
+    d = {"version": VERSION, "completo": d.get("completo", False), "marcas": d.get("marcas", {}), "pendientes": d.get("pendientes", {}),
          "revisar": d.get("revisar", {})}
     desde = DESDE if todo else (hoy - dt.timedelta(days=MARGEN)).isoformat()
     encontradas = buscar_actas(desde, hoy.isoformat())
-    actas = {**d["pendientes"], **encontradas}
+    repaso = {}
+    if viejo:
+        repaso = {m["url"]: [m["fecha"], m["titulo"]] for l in d["marcas"].values() for m in l}
+        repaso.update({u: [DESDE, "Competición"] for u in d["revisar"] if u not in repaso})
+    actas = {**repaso, **d["pendientes"], **encontradas}
     d["pendientes"] = dict(actas)
     if encontradas:
         d["completo"] = True
