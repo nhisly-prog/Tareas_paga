@@ -1,7 +1,287 @@
 {
- "completo": false,
+ "completo": true,
  "marcas": {
   "h7e0pcqscc": [
+   {
+    "prueba": "200 m",
+    "pista": "AL",
+    "marca": "46.73",
+    "viento": "",
+    "fecha": "2022-12-11",
+    "titulo": "Trofeu Sabadell de Promoció en pista coberta (9è Memorial Natàlia Amiel)",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2022/12/resultat-20221211-trofeusabadellpromociopc.pdf",
+    "pagina": 7
+   },
+   {
+    "prueba": "Pes 2kg",
+    "pista": "PC",
+    "marca": "5.36",
+    "viento": "",
+    "fecha": "2022-12-11",
+    "titulo": "Trofeu Sabadell de Promoció en pista coberta (9è Memorial Natàlia Amiel)",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2022/12/resultat-20221211-trofeusabadellpromociopc.pdf",
+    "pagina": 21
+   },
+   {
+    "prueba": "60 m",
+    "pista": "AL",
+    "marca": "12.60",
+    "viento": "",
+    "fecha": "2022-12-18",
+    "titulo": "Trofeu Sabadell de Promoció en pista coberta (9è Memorial Natàlia Amiel)",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2022/12/resultat-20221218-trofeusabadellpromociopc.pdf",
+    "pagina": 1
+   },
+   {
+    "prueba": "Alçada",
+    "pista": "AL",
+    "marca": "0.65",
+    "viento": "",
+    "fecha": "2022-12-18",
+    "titulo": "Trofeu Sabadell de Promoció en pista coberta (9è Memorial Natàlia Amiel)",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2022/12/resultat-20221218-trofeusabadellpromociopc.pdf",
+    "pagina": 10
+   },
+   {
+    "prueba": "60 m",
+    "pista": "PC",
+    "marca": "12.37",
+    "viento": "",
+    "fecha": "2022-12-22",
+    "titulo": "Campionat de Sabadell Absolut en pista coberta",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2022/12/resultat-20221222-cnatsabadellpc.pdf",
+    "pagina": 1
+   },
+   {
+    "prueba": "60 m",
+    "pista": "PC",
+    "marca": "12.04",
+    "viento": "",
+    "fecha": "2023-02-12",
+    "titulo": "Trofeu Sabadell de Promoció en pista coberta (9è Memorial Natàlia Amiel)",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2023/02/resultat-20230212-trofeusabadellpromociopcsabadell.pdf",
+    "pagina": 1
+   },
+   {
+    "prueba": "600 m",
+    "pista": "PC",
+    "marca": "2:22.09",
+    "viento": "",
+    "fecha": "2023-12-03",
+    "titulo": "Trofeu Sabadell de Promoció en pista coberta (10è Memorial Natàlia Amiel)",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2023/12/resultat-20231203-trofeusabadellpromociopc.pdf",
+    "pagina": 10
+   },
+   {
+    "prueba": "Pes 2kg",
+    "pista": "PC",
+    "marca": "3.32",
+    "viento": "",
+    "fecha": "2023-12-03",
+    "titulo": "Trofeu Sabadell de Promoció en pista coberta (10è Memorial Natàlia Amiel)",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2023/12/resultat-20231203-trofeusabadellpromociopc.pdf",
+    "pagina": 23
+   },
+   {
+    "prueba": "1000 m",
+    "pista": "PC",
+    "marca": "4:20.98",
+    "viento": "",
+    "fecha": "2023-12-10",
+    "titulo": "Trofeu Sabadell de Promoció en pista coberta (10è Memorial Natàlia Amiel)",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2023/12/resultat-20231210-trofeusabadellpromociopc.pdf",
+    "pagina": 7
+   },
+   {
+    "prueba": "Pes 2kg",
+    "pista": "PC",
+    "marca": "2:37.34",
+    "viento": "",
+    "fecha": "2023-12-17",
+    "titulo": "Trofeu Sabadell de Promoció en pista coberta (10è Memorial Natàlia Amiel)",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2023/12/resultat-20231217-trofeusabadellpromociopc.pdf",
+    "pagina": 20
+   },
+   {
+    "prueba": "60 m",
+    "pista": "PC",
+    "marca": "11.23",
+    "viento": "",
+    "fecha": "2024-03-16",
+    "titulo": "Copa Promoció Sub 8 i Sub 10 en pista coberta",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2024/03/resultat-20240316-copapromociosub810pcsabadell.pdf",
+    "pagina": 3
+   },
+   {
+    "prueba": "Llargada",
+    "pista": "PC",
+    "marca": "2.46",
+    "viento": "",
+    "fecha": "2024-03-16",
+    "titulo": "Copa Promoció Sub 8 i Sub 10 en pista coberta",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2024/03/resultat-20240316-copapromociosub810pcsabadell.pdf",
+    "pagina": 11
+   },
+   {
+    "prueba": "Alçada",
+    "pista": "AL",
+    "marca": "0.85",
+    "viento": "",
+    "fecha": "2024-04-20",
+    "titulo": "Control de Promoció Sub 8-10-12 (1a Jornada)",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2024/04/resultat-20240420-controlsub81012vilanova.pdf",
+    "pagina": 14
+   },
+   {
+    "prueba": "Javelina",
+    "pista": "AL",
+    "marca": "16.33",
+    "viento": "",
+    "fecha": "2024-04-20",
+    "titulo": "Control de Promoció Sub 8-10-12 (1a Jornada)",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2024/04/resultat-20240420-controlsub81012vilanova.pdf",
+    "pagina": 25
+   },
+   {
+    "prueba": "60 m",
+    "pista": "AL",
+    "marca": "11.27",
+    "viento": "",
+    "fecha": "2024-05-11",
+    "titulo": "Jornada Control Promoció Vallès",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2024/05/resultat-20240511-controlvallessabadell.pdf",
+    "pagina": 1
+   },
+   {
+    "prueba": "Javelina",
+    "pista": "AL",
+    "marca": "15.64",
+    "viento": "",
+    "fecha": "2024-05-18",
+    "titulo": "Jornada Control Promoció Vallès",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2024/05/resultat-20240518-controlpromociosabadell.pdf",
+    "pagina": 6
+   },
+   {
+    "prueba": "Llargada",
+    "pista": "AL",
+    "marca": "2.56",
+    "viento": "",
+    "fecha": "2024-05-18",
+    "titulo": "Jornada Control Promoció Vallès",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2024/05/resultat-20240518-controlpromociosabadell.pdf",
+    "pagina": 4
+   },
+   {
+    "prueba": "1000 m",
+    "pista": "AL",
+    "marca": "3:58.99",
+    "viento": "",
+    "fecha": "2024-12-28",
+    "titulo": "2a Jornada Memorial Natàlia Amiel Short Track",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2024/12/resultat-20241228-trofeusabadellproomociopc.pdf",
+    "pagina": 10
+   },
+   {
+    "prueba": "1000 m",
+    "pista": "AL",
+    "marca": "3:41.18",
+    "viento": "",
+    "fecha": "2025-02-22",
+    "titulo": "4a Jornada Memorial Natàlia Amiel Short Track",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2025/02/resultat-20250222-trofeusabadellpromociopc.pdf",
+    "pagina": 39
+   },
+   {
+    "prueba": "Llargada",
+    "pista": "AL",
+    "marca": "2.82",
+    "viento": "",
+    "fecha": "2025-02-22",
+    "titulo": "4a Jornada Memorial Natàlia Amiel Short Track",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2025/02/resultat-20250222-trofeusabadellpromociopc.pdf",
+    "pagina": 45
+   },
+   {
+    "prueba": "Llargada",
+    "pista": "AL",
+    "marca": "2.67",
+    "viento": "",
+    "fecha": "2025-03-08",
+    "titulo": "5a Jornada Memorial Natàlia Amiel Short Track",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2025/03/resultat-20250308-trofeupromociosabadellpc.pdf",
+    "pagina": 40
+   },
+   {
+    "prueba": "400 m",
+    "pista": "AL",
+    "marca": "1:28.95",
+    "viento": "",
+    "fecha": "2025-05-03",
+    "titulo": "Control de Promoció Sub 8-10-12 (2a Jornada)",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2025/05/resultat-20250503-controlsub81012santacoloma.pdf",
+    "pagina": 62
+   },
+   {
+    "prueba": "400 m",
+    "pista": "AL",
+    "marca": "1:22.40",
+    "viento": "",
+    "fecha": "2025-05-10",
+    "titulo": "Jornada Control de Promoció Vallès",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2025/05/resultat-20250510-controlinternjasabadell.pdf",
+    "pagina": 17
+   },
+   {
+    "prueba": "Llargada",
+    "pista": "AL",
+    "marca": "3.05",
+    "viento": "",
+    "fecha": "2025-05-10",
+    "titulo": "Jornada Control de Promoció Vallès",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2025/05/resultat-20250510-controlinternjasabadell.pdf",
+    "pagina": 25
+   },
+   {
+    "prueba": "1000 m",
+    "pista": "AL",
+    "marca": "3:52.96",
+    "viento": "",
+    "fecha": "2025-05-17",
+    "titulo": "Jornada Control de Promoció Vallès",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2025/05/resultat-20250517-controlvallessabadell.pdf",
+    "pagina": 8
+   },
+   {
+    "prueba": "400 m",
+    "pista": "AL",
+    "marca": "1:24.64",
+    "viento": "",
+    "fecha": "2025-05-31",
+    "titulo": "Campionat de Catalunya de Clubs Sub 10",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2025/06/resultat-20250531-catclubssub10vilanova.pdf",
+    "pagina": 6
+   },
+   {
+    "prueba": "1000 m",
+    "pista": "AL",
+    "marca": "3:45.08",
+    "viento": "",
+    "fecha": "2025-06-07",
+    "titulo": "Campionat de Catalunya Sub 10 (Jornada prèvia)",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2025/06/resultat-20250607-catsub10previavilanova.pdf",
+    "pagina": 20
+   },
+   {
+    "prueba": "Llargada",
+    "pista": "AL",
+    "marca": "2.97",
+    "viento": "",
+    "fecha": "2025-06-07",
+    "titulo": "Campionat de Catalunya Sub 10 (Jornada prèvia)",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2025/06/resultat-20250607-catsub10previavilanova.pdf",
+    "pagina": 28
+   },
    {
     "prueba": "200 m",
     "pista": "PC",
@@ -10,7 +290,7 @@
     "fecha": "2025-11-29",
     "titulo": "1a Jornada Trofeu Natàlia Amiel ST",
     "url": "https://fcatletisme.cat/wp-content/uploads/2025/11/resultat-20251129-trofeusabadellpromociopc.pdf",
-    "pagina": 38
+    "pagina": 27
    },
    {
     "prueba": "Llargada",
@@ -20,7 +300,7 @@
     "fecha": "2025-11-29",
     "titulo": "1a Jornada Trofeu Natàlia Amiel ST",
     "url": "https://fcatletisme.cat/wp-content/uploads/2025/11/resultat-20251129-trofeusabadellpromociopc.pdf",
-    "pagina": 57
+    "pagina": 55
    },
    {
     "prueba": "600 m",
@@ -30,7 +310,7 @@
     "fecha": "2025-12-27",
     "titulo": "2a Jornada Trofeu Natàlia Amiel ST",
     "url": "https://fcatletisme.cat/wp-content/uploads/2025/12/resultat-20251227-trofeusabadellpromociopc.pdf",
-    "pagina": 15
+    "pagina": 10
    },
    {
     "prueba": "Alçada",
@@ -50,7 +330,7 @@
     "fecha": "2026-01-31",
     "titulo": "4a Jornada Trofeu Natàlia Amiel ST",
     "url": "https://fcatletisme.cat/wp-content/uploads/2026/01/resultat-20260131-trofeunataliaamielpcsabadell.pdf",
-    "pagina": 24
+    "pagina": 22
    },
    {
     "prueba": "60 m tanques (0,50)",
@@ -60,7 +340,7 @@
     "fecha": "2026-04-18",
     "titulo": "Control Sub 8-10-12 (1a Jornada)",
     "url": "https://fcatletisme.cat/wp-content/uploads/2026/04/resultat-20260418-controlsub81012vic.pdf",
-    "pagina": 34
+    "pagina": 31
    },
    {
     "prueba": "Llargada",
@@ -70,7 +350,7 @@
     "fecha": "2026-04-18",
     "titulo": "Control Sub 8-10-12 (1a Jornada)",
     "url": "https://fcatletisme.cat/wp-content/uploads/2026/04/resultat-20260418-controlsub81012vic.pdf",
-    "pagina": 50
+    "pagina": 48
    },
    {
     "prueba": "Disc 600g",
@@ -100,7 +380,7 @@
     "fecha": "2026-11-22",
     "titulo": "73è Campionat de Sabadell",
     "url": "https://fcatletisme.cat/wp-content/uploads/2026/11/resultat-20261122-cnatsabadell.pdf",
-    "pagina": 37
+    "pagina": 35
    },
    {
     "prueba": "Llargada",
@@ -120,7 +400,7 @@
     "fecha": "2026-12-06",
     "titulo": "1a Jornada Trofeu Natàlia Amiel ST",
     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/resultat-20261206-trofeunataliaamielpcsabadell.pdf",
-    "pagina": 30
+    "pagina": 29
    },
    {
     "prueba": "Pes 2kg",
@@ -140,7 +420,7 @@
     "fecha": "2026-12-19",
     "titulo": "Control de Nadal de Promoció FCA Sub 8-10-12-14 ST",
     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/resultat-20261219-controlfcanadalpcsabadell.pdf",
-    "pagina": 62
+    "pagina": 56
    },
    {
     "prueba": "Llargada",
@@ -150,10 +430,600 @@
     "fecha": "2026-12-19",
     "titulo": "Control de Nadal de Promoció FCA Sub 8-10-12-14 ST",
     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/resultat-20261219-controlfcanadalpcsabadell.pdf",
-    "pagina": 108
+    "pagina": 106
    }
   ],
   "1d2oo4p7a8v": [
+   {
+    "prueba": "60 m",
+    "pista": "AL",
+    "marca": "11.04",
+    "viento": "",
+    "fecha": "2022-12-11",
+    "titulo": "Trofeu Sabadell de Promoció en pista coberta (9è Memorial Natàlia Amiel)",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2022/12/resultat-20221211-trofeusabadellpromociopc.pdf",
+    "pagina": 23
+   },
+   {
+    "prueba": "600 m",
+    "pista": "AL",
+    "marca": "2:28.48",
+    "viento": "",
+    "fecha": "2022-12-11",
+    "titulo": "Trofeu Sabadell de Promoció en pista coberta (9è Memorial Natàlia Amiel)",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2022/12/resultat-20221211-trofeusabadellpromociopc.pdf",
+    "pagina": 33
+   },
+   {
+    "prueba": "1000 m",
+    "pista": "PC",
+    "marca": "4:10.00",
+    "viento": "",
+    "fecha": "2022-12-18",
+    "titulo": "Trofeu Sabadell de Promoció en pista coberta (9è Memorial Natàlia Amiel)",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2022/12/resultat-20221218-trofeusabadellpromociopc.pdf",
+    "pagina": 24
+   },
+   {
+    "prueba": "Llargada",
+    "pista": "PC",
+    "marca": "2.62",
+    "viento": "",
+    "fecha": "2022-12-18",
+    "titulo": "Trofeu Sabadell de Promoció en pista coberta (9è Memorial Natàlia Amiel)",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2022/12/resultat-20221218-trofeusabadellpromociopc.pdf",
+    "pagina": 33
+   },
+   {
+    "prueba": "60 m",
+    "pista": "PC",
+    "marca": "10.89",
+    "viento": "",
+    "fecha": "2022-12-22",
+    "titulo": "Campionat de Sabadell Absolut en pista coberta",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2022/12/resultat-20221222-cnatsabadellpc.pdf",
+    "pagina": 11
+   },
+   {
+    "prueba": "60 m",
+    "pista": "PC",
+    "marca": "10.82",
+    "viento": "",
+    "fecha": "2023-02-04",
+    "titulo": "Trofeu Sabadell de Promoció en pista coberta (9è Memorial Natàlia Amiel)",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2023/02/resultat-20230204-trofeusabadellpromociopc.pdf",
+    "pagina": 19
+   },
+   {
+    "prueba": "Llargada",
+    "pista": "PC",
+    "marca": "2.54",
+    "viento": "",
+    "fecha": "2023-02-04",
+    "titulo": "Trofeu Sabadell de Promoció en pista coberta (9è Memorial Natàlia Amiel)",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2023/02/resultat-20230204-trofeusabadellpromociopc.pdf",
+    "pagina": 30
+   },
+   {
+    "prueba": "1000 m",
+    "pista": "PC",
+    "marca": "3:55.28",
+    "viento": "",
+    "fecha": "2023-02-12",
+    "titulo": "Trofeu Sabadell de Promoció en pista coberta (9è Memorial Natàlia Amiel)",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2023/02/resultat-20230212-trofeusabadellpromociopcsabadell.pdf",
+    "pagina": 22
+   },
+   {
+    "prueba": "Javelina",
+    "pista": "AL",
+    "marca": "13.40",
+    "viento": "",
+    "fecha": "2023-04-23",
+    "titulo": "Decath-club (1a Jornada de Combinada per equips de Promoció)",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2023/04/resultat-20230423-decathclubsabadell.pdf",
+    "pagina": 10
+   },
+   {
+    "prueba": "Javelina 500g",
+    "pista": "AL",
+    "marca": "43.77",
+    "viento": "",
+    "fecha": "2023-04-23",
+    "titulo": "Decath-club (1a Jornada de Combinada per equips de Promoció)",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2023/04/resultat-20230423-decathclubsabadell.pdf",
+    "pagina": 5
+   },
+   {
+    "prueba": "Llargada",
+    "pista": "AL",
+    "marca": "2.95",
+    "viento": "",
+    "fecha": "2023-04-23",
+    "titulo": "Decath-club (1a Jornada de Combinada per equips de Promoció)",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2023/04/resultat-20230423-decathclubsabadell.pdf",
+    "pagina": 9
+   },
+   {
+    "prueba": "1000 m",
+    "pista": "AL",
+    "marca": "4:23.11",
+    "viento": "",
+    "fecha": "2023-05-07",
+    "titulo": "Control de Promoció del Vallès",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2023/05/resultat-20230507-controlpromociosabadell.pdf",
+    "pagina": 12
+   },
+   {
+    "prueba": "60 m",
+    "pista": "AL",
+    "marca": "10.85",
+    "viento": "",
+    "fecha": "2023-05-07",
+    "titulo": "Control de Promoció del Vallès",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2023/05/resultat-20230507-controlpromociosabadell.pdf",
+    "pagina": 10
+   },
+   {
+    "prueba": "Llargada",
+    "pista": "AL",
+    "marca": "3.21",
+    "viento": "",
+    "fecha": "2023-05-13",
+    "titulo": "Control de Promoció del Vallès",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2023/05/resultat-20230513-controlpromociovallessabadell.pdf",
+    "pagina": 11
+   },
+   {
+    "prueba": "Llargada",
+    "pista": "AL",
+    "marca": "3.08",
+    "viento": "",
+    "fecha": "2023-05-21",
+    "titulo": "Campionat de Catalunya de Clubs Sub 10",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2023/05/resultat-20230521-catclubsalsub10elprat.pdf",
+    "pagina": 14
+   },
+   {
+    "prueba": "60 m",
+    "pista": "AL",
+    "marca": "11.04",
+    "viento": "",
+    "fecha": "2023-05-27",
+    "titulo": "Control de Promoció del Vallès",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2023/05/resultat-20230527-controlpromociovallessabadell.pdf",
+    "pagina": 10
+   },
+   {
+    "prueba": "Alçada",
+    "pista": "AL",
+    "marca": "1.03",
+    "viento": "",
+    "fecha": "2023-05-27",
+    "titulo": "Control de Promoció del Vallès",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2023/05/resultat-20230527-controlpromociovallessabadell.pdf",
+    "pagina": 13
+   },
+   {
+    "prueba": "Alçada",
+    "pista": "AL",
+    "marca": "1.03",
+    "viento": "",
+    "fecha": "2023-06-11",
+    "titulo": "Campionat de Catalunya Sub 10 (Jornada prèvia)",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2023/06/resultat-20230611-catsub10previavilanova.pdf",
+    "pagina": 14
+   },
+   {
+    "prueba": "Llargada",
+    "pista": "AL",
+    "marca": "2.87",
+    "viento": "",
+    "fecha": "2023-06-11",
+    "titulo": "Campionat de Catalunya Sub 10 (Jornada prèvia)",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2023/06/resultat-20230611-catsub10previavilanova.pdf",
+    "pagina": 16
+   },
+   {
+    "prueba": "Alçada",
+    "pista": "AL",
+    "marca": "1.11",
+    "viento": "",
+    "fecha": "2023-06-17",
+    "titulo": "Campionat de Catalunya Sub 10 (Jornada final)",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2023/06/resultat-20230617-catsub10finalelprat.pdf",
+    "pagina": 8
+   },
+   {
+    "prueba": "600 m",
+    "pista": "PC",
+    "marca": "2:20.01",
+    "viento": "",
+    "fecha": "2023-12-03",
+    "titulo": "Trofeu Sabadell de Promoció en pista coberta (10è Memorial Natàlia Amiel)",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2023/12/resultat-20231203-trofeusabadellpromociopc.pdf",
+    "pagina": 36
+   },
+   {
+    "prueba": "Llargada",
+    "pista": "PC",
+    "marca": "2.81",
+    "viento": "",
+    "fecha": "2023-12-03",
+    "titulo": "Trofeu Sabadell de Promoció en pista coberta (10è Memorial Natàlia Amiel)",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2023/12/resultat-20231203-trofeusabadellpromociopc.pdf",
+    "pagina": 41
+   },
+   {
+    "prueba": "1000 m",
+    "pista": "PC",
+    "marca": "4:14.39",
+    "viento": "",
+    "fecha": "2023-12-10",
+    "titulo": "Trofeu Sabadell de Promoció en pista coberta (10è Memorial Natàlia Amiel)",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2023/12/resultat-20231210-trofeusabadellpromociopc.pdf",
+    "pagina": 27
+   },
+   {
+    "prueba": "Llargada",
+    "pista": "PC",
+    "marca": "2.74",
+    "viento": "",
+    "fecha": "2023-12-17",
+    "titulo": "Trofeu Sabadell de Promoció en pista coberta (10è Memorial Natàlia Amiel)",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2023/12/resultat-20231217-trofeusabadellpromociopc.pdf",
+    "pagina": 35
+   },
+   {
+    "prueba": "Pes 2kg",
+    "pista": "PC",
+    "marca": "2:20.62",
+    "viento": "",
+    "fecha": "2023-12-17",
+    "titulo": "Trofeu Sabadell de Promoció en pista coberta (10è Memorial Natàlia Amiel)",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2023/12/resultat-20231217-trofeusabadellpromociopc.pdf",
+    "pagina": 17
+   },
+   {
+    "prueba": "600 m",
+    "pista": "PC",
+    "marca": "2:07.10",
+    "viento": "",
+    "fecha": "2024-02-18",
+    "titulo": "Campionat de Catalunya de Clubs A Sub 12 en pista coberta",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2024/02/resultat-20240218-catclubsasub12pcsabadell.pdf",
+    "pagina": 9
+   },
+   {
+    "prueba": "600 m",
+    "pista": "PC",
+    "marca": "2:06.58",
+    "viento": "",
+    "fecha": "2024-03-16",
+    "titulo": "Prèvia Campionat de Catalunya Sub12 en pista coberta",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2024/03/resultat-20240316-catsub12previapcsabadell.pdf",
+    "pagina": 16
+   },
+   {
+    "prueba": "Llargada",
+    "pista": "AL",
+    "marca": "3.66",
+    "viento": "",
+    "fecha": "2024-04-20",
+    "titulo": "Control de Promoció Sub 8-10-12 (1a Jornada)",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2024/04/resultat-20240420-controlsub81012vilanova.pdf",
+    "pagina": 39
+   },
+   {
+    "prueba": "Pes 2kg",
+    "pista": "AL",
+    "marca": "4.87",
+    "viento": "",
+    "fecha": "2024-04-20",
+    "titulo": "Control de Promoció Sub 8-10-12 (1a Jornada)",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2024/04/resultat-20240420-controlsub81012vilanova.pdf",
+    "pagina": 43
+   },
+   {
+    "prueba": "2000 m marxa",
+    "pista": "AL",
+    "marca": "7:48.15",
+    "viento": "",
+    "fecha": "2024-05-04",
+    "titulo": "Campionat de Catalunya de Clubs Sub 12",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2024/05/resultat-20240504-catclubssub12mataro.pdf",
+    "pagina": 27
+   },
+   {
+    "prueba": "600 m",
+    "pista": "AL",
+    "marca": "2:12.99",
+    "viento": "",
+    "fecha": "2024-05-04",
+    "titulo": "Campionat de Catalunya de Clubs Sub 12",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2024/05/resultat-20240504-catclubssub12mataro.pdf",
+    "pagina": 15
+   },
+   {
+    "prueba": "60 m",
+    "pista": "AL",
+    "marca": "10.31",
+    "viento": "",
+    "fecha": "2024-05-11",
+    "titulo": "Jornada Control Promoció Vallès",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2024/05/resultat-20240511-controlvallessabadell.pdf",
+    "pagina": 4
+   },
+   {
+    "prueba": "Llargada",
+    "pista": "AL",
+    "marca": "3.54",
+    "viento": "",
+    "fecha": "2024-05-11",
+    "titulo": "Jornada Control Promoció Vallès",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2024/05/resultat-20240511-controlvallessabadell.pdf",
+    "pagina": 7
+   },
+   {
+    "prueba": "60 m tanques (0,50)",
+    "pista": "AL",
+    "marca": "13.46",
+    "viento": "",
+    "fecha": "2024-05-18",
+    "titulo": "Jornada Control Promoció Vallès",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2024/05/resultat-20240518-controlpromociosabadell.pdf",
+    "pagina": 10
+   },
+   {
+    "prueba": "Alçada",
+    "pista": "AL",
+    "marca": "1.15",
+    "viento": "",
+    "fecha": "2024-05-18",
+    "titulo": "Jornada Control Promoció Vallès",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2024/05/resultat-20240518-controlpromociosabadell.pdf",
+    "pagina": 10
+   },
+   {
+    "prueba": "Javelina",
+    "pista": "AL",
+    "marca": "39.82",
+    "viento": "",
+    "fecha": "2024-05-18",
+    "titulo": "Jornada Control Promoció Vallès",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2024/05/resultat-20240518-controlpromociosabadell.pdf",
+    "pagina": 7
+   },
+   {
+    "prueba": "Alçada",
+    "pista": "AL",
+    "marca": "1.18",
+    "viento": "",
+    "fecha": "2024-06-01",
+    "titulo": "Campionat de Catalunya Sub 12 (Jornada Prèvia)",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2024/06/resultat-20240601-catsub12previagava.pdf",
+    "pagina": 22
+   },
+   {
+    "prueba": "Llargada",
+    "pista": "AL",
+    "marca": "3.52",
+    "viento": "",
+    "fecha": "2024-06-01",
+    "titulo": "Campionat de Catalunya Sub 12 (Jornada Prèvia)",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2024/06/resultat-20240601-catsub12previagava.pdf",
+    "pagina": 24
+   },
+   {
+    "prueba": "1000 m",
+    "pista": "AL",
+    "marca": "4:13.10",
+    "viento": "",
+    "fecha": "2024-12-28",
+    "titulo": "2a Jornada Memorial Natàlia Amiel Short Track",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2024/12/resultat-20241228-trofeusabadellproomociopc.pdf",
+    "pagina": 70
+   },
+   {
+    "prueba": "Alçada",
+    "pista": "AL",
+    "marca": "1.00",
+    "viento": "",
+    "fecha": "2024-12-28",
+    "titulo": "2a Jornada Memorial Natàlia Amiel Short Track",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2024/12/resultat-20241228-trofeusabadellproomociopc.pdf",
+    "pagina": 94
+   },
+   {
+    "prueba": "Llargada",
+    "pista": "AL",
+    "marca": "3.19",
+    "viento": "",
+    "fecha": "2025-01-18",
+    "titulo": "3a Jornada Memorial Natàlia Amiel Short Track",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2025/01/resultat-20250118-trofeusabadellpromociopc.pdf",
+    "pagina": 162
+   },
+   {
+    "prueba": "200 m",
+    "pista": "AL",
+    "marca": "33.28",
+    "viento": "",
+    "fecha": "2025-02-22",
+    "titulo": "4a Jornada Memorial Natàlia Amiel Short Track",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2025/02/resultat-20250222-trofeusabadellpromociopc.pdf",
+    "pagina": 55
+   },
+   {
+    "prueba": "200 m",
+    "pista": "AL",
+    "marca": "32.73",
+    "viento": "",
+    "fecha": "2025-03-08",
+    "titulo": "5a Jornada Memorial Natàlia Amiel Short Track",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2025/03/resultat-20250308-trofeupromociosabadellpc.pdf",
+    "pagina": 62
+   },
+   {
+    "prueba": "Alçada",
+    "pista": "AL",
+    "marca": "1.10",
+    "viento": "",
+    "fecha": "2025-03-08",
+    "titulo": "5a Jornada Memorial Natàlia Amiel Short Track",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2025/03/resultat-20250308-trofeupromociosabadellpc.pdf",
+    "pagina": 75
+   },
+   {
+    "prueba": "Llargada",
+    "pista": "PC",
+    "marca": "3.54",
+    "viento": "",
+    "fecha": "2025-03-08",
+    "titulo": "Campionat de Catalunya de Clubs «A» Sub12 Short Track",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2025/03/resultat-20250308-catclubssub12apc.pdf",
+    "pagina": 35
+   },
+   {
+    "prueba": "Alçada",
+    "pista": "PC",
+    "marca": "1.11",
+    "viento": "",
+    "fecha": "2025-03-15",
+    "titulo": "Prèvia Campionat de Catalunya Sub12 Short Track",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2025/03/resultat-20250315-catsub12previapc.pdf",
+    "pagina": 64
+   },
+   {
+    "prueba": "Llargada",
+    "pista": "PC",
+    "marca": "3.49",
+    "viento": "",
+    "fecha": "2025-03-15",
+    "titulo": "Prèvia Campionat de Catalunya Sub12 Short Track",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2025/03/resultat-20250315-catsub12previapc.pdf",
+    "pagina": 66
+   },
+   {
+    "prueba": "Alçada",
+    "pista": "PC",
+    "marca": "1.15",
+    "viento": "",
+    "fecha": "2025-03-22",
+    "titulo": "Final Campionat de Catalunya Sub12 Short Track",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2025/03/resultat-20250322-catsub12finalpcsabadell.pdf",
+    "pagina": 34
+   },
+   {
+    "prueba": "Llargada",
+    "pista": "PC",
+    "marca": "3.60",
+    "viento": "",
+    "fecha": "2025-03-22",
+    "titulo": "Final Campionat de Catalunya Sub12 Short Track",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2025/03/resultat-20250322-catsub12finalpcsabadell.pdf",
+    "pagina": 36
+   },
+   {
+    "prueba": "120 m",
+    "pista": "AL",
+    "marca": "19.06",
+    "viento": "",
+    "fecha": "2025-05-03",
+    "titulo": "Control de Promoció Sub 8-10-12 (2a Jornada)",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2025/05/resultat-20250503-controlsub81012santacoloma.pdf",
+    "pagina": 138
+   },
+   {
+    "prueba": "Alçada",
+    "pista": "AL",
+    "marca": "1.10",
+    "viento": "",
+    "fecha": "2025-05-03",
+    "titulo": "Control de Promoció Sub 8-10-12 (2a Jornada)",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2025/05/resultat-20250503-controlsub81012santacoloma.pdf",
+    "pagina": 170
+   },
+   {
+    "prueba": "600 m",
+    "pista": "AL",
+    "marca": "2:00.30",
+    "viento": "",
+    "fecha": "2025-05-10",
+    "titulo": "Jornada Control de Promoció Vallès",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2025/05/resultat-20250510-controlinternjasabadell.pdf",
+    "pagina": 55
+   },
+   {
+    "prueba": "Alçada",
+    "pista": "AL",
+    "marca": "1.15",
+    "viento": "",
+    "fecha": "2025-05-10",
+    "titulo": "Jornada Control de Promoció Vallès",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2025/05/resultat-20250510-controlinternjasabadell.pdf",
+    "pagina": 62
+   },
+   {
+    "prueba": "1000 m",
+    "pista": "AL",
+    "marca": "3:44.50",
+    "viento": "",
+    "fecha": "2025-05-17",
+    "titulo": "Jornada Control de Promoció Vallès",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2025/05/resultat-20250517-controlvallessabadell.pdf",
+    "pagina": 34
+   },
+   {
+    "prueba": "Llargada",
+    "pista": "AL",
+    "marca": "3.94",
+    "viento": "",
+    "fecha": "2025-05-17",
+    "titulo": "Jornada Control de Promoció Vallès",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2025/05/resultat-20250517-controlvallessabadell.pdf",
+    "pagina": 41
+   },
+   {
+    "prueba": "Llargada",
+    "pista": "AL",
+    "marca": "3.87",
+    "viento": "",
+    "fecha": "2025-05-31",
+    "titulo": "Campionat de Catalunya de Clubs Sub 12 (Grup A)",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2025/06/resultat-20250531-catclubssub12avilanova.pdf",
+    "pagina": 28
+   },
+   {
+    "prueba": "600 m",
+    "pista": "AL",
+    "marca": "1:56.87",
+    "viento": "",
+    "fecha": "2025-06-07",
+    "titulo": "Campionat de Catalunya Sub 12 (Jornada prèvia)",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2025/06/resultat-20250607-catsub12previavilanova.pdf",
+    "pagina": 58
+   },
+   {
+    "prueba": "Llargada",
+    "pista": "AL",
+    "marca": "3.67",
+    "viento": "",
+    "fecha": "2025-06-07",
+    "titulo": "Campionat de Catalunya Sub 12 (Jornada prèvia)",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2025/06/resultat-20250607-catsub12previavilanova.pdf",
+    "pagina": 76
+   },
+   {
+    "prueba": "600 m",
+    "pista": "AL",
+    "marca": "1:59.21",
+    "viento": "",
+    "fecha": "2025-06-14",
+    "titulo": "Campionat de Catalunya Sub12 (Jornada Final)",
+    "url": "https://fcatletisme.cat/wp-content/uploads/2025/07/resultat-20250614-catsub12finalcastellar.pdf",
+    "pagina": 31
+   },
    {
     "prueba": "600 m",
     "pista": "PC",
@@ -162,7 +1032,7 @@
     "fecha": "2025-11-29",
     "titulo": "1a Jornada Trofeu Natàlia Amiel ST",
     "url": "https://fcatletisme.cat/wp-content/uploads/2025/11/resultat-20251129-trofeusabadellpromociopc.pdf",
-    "pagina": 106
+    "pagina": 101
    },
    {
     "prueba": "Llargada",
@@ -172,7 +1042,7 @@
     "fecha": "2025-11-29",
     "titulo": "1a Jornada Trofeu Natàlia Amiel ST",
     "url": "https://fcatletisme.cat/wp-content/uploads/2025/11/resultat-20251129-trofeusabadellpromociopc.pdf",
-    "pagina": 119
+    "pagina": 116
    },
    {
     "prueba": "Alçada",
@@ -202,7 +1072,7 @@
     "fecha": "2025-12-27",
     "titulo": "2a Jornada Trofeu Natàlia Amiel ST",
     "url": "https://fcatletisme.cat/wp-content/uploads/2025/12/resultat-20251227-trofeusabadellpromociopc.pdf",
-    "pagina": 57
+    "pagina": 54
    },
    {
     "prueba": "Alçada",
@@ -222,7 +1092,7 @@
     "fecha": "2026-01-17",
     "titulo": "3a Jornada Trofeu Natàlia Amiel ST",
     "url": "https://fcatletisme.cat/wp-content/uploads/2026/01/resultat-20260117-trofeusabadellpromociopc.pdf",
-    "pagina": 113
+    "pagina": 107
    },
    {
     "prueba": "Pes 3kg",
@@ -252,7 +1122,7 @@
     "fecha": "2026-02-28",
     "titulo": "Control FCA de promoció Sub12-14 ST",
     "url": "https://fcatletisme.cat/wp-content/uploads/2026/02/resultat-20260228-controlsub1214pcsabadell.pdf",
-    "pagina": 143
+    "pagina": 139
    },
    {
     "prueba": "Alçada",
@@ -302,17 +1172,17 @@
     "fecha": "2026-04-19",
     "titulo": "Control Sub 14 (1a Jornada)",
     "url": "https://fcatletisme.cat/wp-content/uploads/2026/04/resultat-20260419-controlsub14vic.pdf",
-    "pagina": 55
+    "pagina": 54
    },
    {
     "prueba": "80 m tanques (0,762)",
     "pista": "AL",
     "marca": "15.93",
-    "viento": "+0.8",
+    "viento": "",
     "fecha": "2026-04-19",
     "titulo": "Control Sub 14 (1a Jornada)",
     "url": "https://fcatletisme.cat/wp-content/uploads/2026/04/resultat-20260419-controlsub14vic.pdf",
-    "pagina": 52
+    "pagina": 50
    },
    {
     "prueba": "220 m",
@@ -322,7 +1192,7 @@
     "fecha": "2026-05-02",
     "titulo": "Control Sub 14 (2a Jornada)",
     "url": "https://fcatletisme.cat/wp-content/uploads/2026/05/resultat-20260502-controlsub14gava.pdf",
-    "pagina": 65
+    "pagina": 60
    },
    {
     "prueba": "Triple",
@@ -332,7 +1202,7 @@
     "fecha": "2026-05-02",
     "titulo": "Control Sub 14 (2a Jornada)",
     "url": "https://fcatletisme.cat/wp-content/uploads/2026/05/resultat-20260502-controlsub14gava.pdf",
-    "pagina": 75
+    "pagina": 74
    },
    {
     "prueba": "1000 m",
@@ -362,7 +1232,7 @@
     "fecha": "2026-05-23",
     "titulo": "Campionat de Catalunya de Clubs B Sub14",
     "url": "https://fcatletisme.cat/wp-content/uploads/2026/05/resultat-20260523-catclubsbsub14vilanova.pdf",
-    "pagina": 48
+    "pagina": 47
    },
    {
     "prueba": "Alçada",
@@ -382,7 +1252,7 @@
     "fecha": "2026-06-07",
     "titulo": "Campionat de Catalunya Sub14 (Jornada prèvia)",
     "url": "https://fcatletisme.cat/wp-content/uploads/2026/06/resultat-20260607-catsub14previasantceloni.pdf",
-    "pagina": 102
+    "pagina": 99
    },
    {
     "prueba": "Triple",
@@ -412,7 +1282,7 @@
     "fecha": "2026-11-22",
     "titulo": "73è Campionat de Sabadell",
     "url": "https://fcatletisme.cat/wp-content/uploads/2026/11/resultat-20261122-cnatsabadell.pdf",
-    "pagina": 88
+    "pagina": 86
    },
    {
     "prueba": "Llargada",
@@ -432,7 +1302,7 @@
     "fecha": "2026-12-05",
     "titulo": "Control de Proves Combinades Sub 14 ST",
     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/resultat-20261205-controlcombinadessub14pcsabadell.pdf",
-    "pagina": 27
+    "pagina": 25
    },
    {
     "prueba": "Alçada",
@@ -442,7 +1312,7 @@
     "fecha": "2026-12-05",
     "titulo": "Control de Proves Combinades Sub 14 ST",
     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/resultat-20261205-controlcombinadessub14pcsabadell.pdf",
-    "pagina": 31
+    "pagina": 30
    },
    {
     "prueba": "Llargada",
@@ -452,7 +1322,7 @@
     "fecha": "2026-12-05",
     "titulo": "Control de Proves Combinades Sub 14 ST",
     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/resultat-20261205-controlcombinadessub14pcsabadell.pdf",
-    "pagina": 39
+    "pagina": 38
    },
    {
     "prueba": "Pes",
@@ -462,7 +1332,7 @@
     "fecha": "2026-12-05",
     "titulo": "Control de Proves Combinades Sub 14 ST",
     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/resultat-20261205-controlcombinadessub14pcsabadell.pdf",
-    "pagina": 35
+    "pagina": 34
    },
    {
     "prueba": "Tetratló",
@@ -507,6 +1377,20 @@
   ]
  },
  "pendientes": {},
- "revisar": {},
+ "revisar": {
+  "https://fcatletisme.cat/wp-content/uploads/2023/12/resultat-20231210-trofeusabadellpromociopc.pdf": [
+   33
+  ],
+  "https://fcatletisme.cat/wp-content/uploads/2024/04/resultat-20240406-catrelleuspromociopreviaarbeca.pdf": [
+   22,
+   24
+  ],
+  "https://fcatletisme.cat/wp-content/uploads/2024/05/resultat-20240518-controlpromociosabadell.pdf": [
+   6
+  ],
+  "https://fcatletisme.cat/wp-content/uploads/2026/05/resultat-20260509-controlpromociovallessabadell.pdf": [
+   37
+  ]
+ },
  "actualizado": "2027-01-01"
 }
