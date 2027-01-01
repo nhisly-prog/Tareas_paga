@@ -1,0 +1,34 @@
+name: Actualizar marcas de atletismo
+on:
+  schedule:
+    - cron: "0 7 * * 1,3"   # lunes y miércoles, 07:00 UTC
+  workflow_dispatch:         # botón para lanzarlo a mano
+    inputs:
+      todo:
+        description: Revisar todas las actas desde la temporada 2022
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths: [actualizar_marcas.py]
+permissions:
+  contents: write
+concurrency: marcas
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests pymupdf
+      - run: python actualizar_marcas.py ${{ inputs.todo && '--todo' || '' }}
+        timeout-minutes: 300
+      - name: Guardar las marcas
+        if: always()
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add marcas.json
+          git diff --cached --quiet || (git commit -m "Actualizar marcas" && git pull --rebase && git push)

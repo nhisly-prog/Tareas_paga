@@ -33,7 +33,11 @@ Tareas de casa, puntos del mes y ahorros. La página va en GitHub Pages y los da
 
 ## Atletismo
 
-Las marcas se leen de `datos.json`, en el repositorio Resultados_JAS, y se actualizan solas. Cada niño se reconoce por el nombre de pila de la pestaña **Personas**. Si usa un apodo, la página le pedirá su nombre completo una vez en cada dispositivo.
+`actualizar_marcas.py` busca las actas de la Federació Catalana y guarda en `marcas.json` solo las marcas de la familia, desde la temporada 2022. GitHub lo ejecuta cada lunes y miércoles. Para lanzarlo a mano: **Actions > Actualizar marcas de atletismo > Run workflow**.
+
+Los nombres completos van cifrados en el script. Cada niño se reconoce por el nombre de pila de la pestaña **Personas**. Si usa un apodo, la página le pedirá su nombre completo una vez en cada dispositivo.
+
+En `marcas.json`, el apartado `revisar` apunta las actas en las que salen pero no se ha entendido la marca.
 
 ## Privacidad
 
